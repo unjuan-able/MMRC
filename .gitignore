@@ -1,0 +1,10 @@
+# 整个dataset文件夹全部忽略
+dataset/
+# 所有pyc缓存文件
+*.pyc
+# 模型权重文件
+*.pth
+*.pt
+# 表格、视频文件
+*.csv
+*.mp4
